@@ -1,0 +1,6 @@
+# Compiled binary
+/frads
+
+# Local configs / secrets
+frads.yml
+*.env
