@@ -16,9 +16,9 @@ Single-binary Go TUI (**Bubble Tea v2**) for deploying hardened **Remnawave v3**
 
 ```yaml
 panel:
-  url: https://prx.mistoneeer.art
+  url: https://sub.example.com
   api_token: "<remnawave-api-token>"
-  public_ip: 79.120.11.22 # optional; auto-resolved from panel.url if omitted
+  public_ip: 1.2.3.4 # optional; auto-resolved from panel.url if omitted
 
 node:
   ssh_keys:
